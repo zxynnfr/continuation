@@ -1,0 +1,55 @@
+# Damage values are hearts; durations and intervals are Minecraft ticks (20/sec).
+tnt-damage:
+  # Damage is randomized between these values. Values are in hearts.
+  minimum-hearts: 4.0
+  maximum-hearts: 6.0
+
+beam:
+  damage-hearts: 4.0
+  distance: 160
+  radius: 2.0
+  expansion-ticks: 20
+  particles-per-ring: 144
+  sonic-boom-particles: 8
+  continuous:
+    lightning:
+      duration-ticks: 60
+      damage-hearts: 1.0
+      interval-ticks: 10
+      # Use real lightning strikes at the 3x3 grid locations.
+      hit-ground: true
+
+fireball:
+  damage-hearts: 1.5
+  duration-ticks: 200
+  fireballs-per-tick: 4
+  radius: 32.0
+  height: 20
+  spread: 1.5
+  explosion-yield: 2.0
+  consume-rod: true
+
+mega-fireball:
+  # Damage is capped at 5 hearts even if this is configured higher.
+  damage-hearts: 5.0
+  explosion-radius: 12.0
+  crater-radius: 20
+  explosion-yield: 12.0
+  spawn-height: 32.0
+  fall-speed: 0.35
+  lifetime-ticks: 100
+  particles: 80
+  consume-rod: true
+
+thunder:
+  interval-ticks: 20
+  range: 160
+  cooldown-seconds: 10
+  # Radius 5 creates a 10-block circular area around each strike.
+  radius: 5.0
+  consume-rod: true
+
+thunder-dungeon:
+  duration-ticks: 1000
+  strike-interval-ticks: 15
+  strike-radius: 20

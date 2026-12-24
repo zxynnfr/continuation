@@ -1,0 +1,21 @@
+plugins {
+    id 'java'
+    id 'com.gradleup.shadow' version '9.2.2'
+}
+
+group = 'dev.fairyzz'
+version = '1.0.2'
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://hub.spigotmc.org/nexus/content/repositories/snapshots/' }
+}
+
+dependencies {
+    compileOnly 'org.spigotmc:spigot-api:1.21.11-R0.1-SNAPSHOT'
+    compileOnly files('libs/OrbitalStrike.jar')
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+}

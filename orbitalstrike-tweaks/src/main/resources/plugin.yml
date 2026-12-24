@@ -1,0 +1,47 @@
+name: OrbitalStrikeTweaks
+version: 1.0.2
+main: dev.fairyzz.orbitalstriketweaks.OrbitalStrikeTweaksPlugin
+api-version: '1.21'
+depend:
+  - OrbitalStrike
+commands:
+  orbitaltweaks:
+    description: Manage OrbitalStrikeTweaks.
+    aliases:
+      - orbitalreload
+    permission: orbital.tweaks
+    usage: /orbitaltweaks reload
+  beamrod:
+    description: Give a Beam fishing rod.
+    aliases:
+      - orbitalbeam
+      - continuousbeamrod
+    permission: orbital.beamrod
+    usage: /beamrod [player] or /continuousbeamrod [player]
+  fireballrod:
+    description: Give a Fireball fishing rod.
+    permission: orbital.fireballrod
+    usage: /fireballrod [player]
+  megafireballrod:
+    description: Give a Massive Fireball fishing rod.
+    permission: orbital.fireballrod
+    usage: /megafireballrod [player]
+  dungeonrod:
+    description: Give a Thunder Dungeon fishing rod.
+    permission: orbital.beamrod
+    usage: /dungeonrod [player]
+  tetherrod:
+    description: Give a two-use player tether fishing rod.
+    permission: orbital.beamrod
+    usage: /tetherrod [player]
+  thunderrod:
+    description: Give a three-strike crosshair-targeting Thunder Rod.
+    permission: orbital.beamrod
+    usage: /thunderrod [player]
+permissions:
+  orbital.tweaks:
+    default: op
+  orbital.beamrod:
+    default: op
+  orbital.fireballrod:
+    default: op

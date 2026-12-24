@@ -1,0 +1,62 @@
+name: GodMace
+version: 1.0.19
+main: com.kodari.godmace.GodMacePlugin
+api-version: '1.21'
+commands:
+  godmace:
+    description: Give yourself a God Mace or reload the plugin configuration.
+    permission: godmace.admin
+    usage: /godmace [reload]
+  ability:
+    description: Use an unlocked God Mace ability.
+    usage: /ability <dash|beam|knockup|aether|aetherheal|aetherstorm|judgement|launch|cosmicteleport|cosmicblackhole>
+  maxmace:
+    description: Fully unlock the God Mace you are holding.
+    permission: godmace.admin
+    usage: /maxmace
+  removecooldowns:
+    description: Toggle your ability cooldowns.
+    permission: godmace.admin
+    usage: /removecooldowns
+  maceannounce:
+    description: Toggle God Mace pickup announcements.
+    usage: /maceannounce
+  nick:
+    description: Set or reset your nickname.
+    usage: /nick <name|off>
+    permission: godmace.nick
+  banonkill:
+    description: Toggle whether a player bans victims on every kill.
+    aliases: [banonkills]
+    permission: godmace.admin
+    usage: /banonkill <player>
+  sword:
+    description: Give a legendary weapon.
+    permission: godmace.admin
+    usage: /sword <aether|judgement|cosmic> [player]
+  trust:
+    description: Protect a player from your sword abilities.
+    usage: /trust <player>
+  mace6:
+    description: Activate Stage 6 chains on the held God Mace.
+    permission: godmace.admin
+    usage: /mace6
+  chain:
+    description: Use a Stage 6 God Mace gravity chain.
+    usage: /chain <1|2|3>
+  shard:
+    description: Give an enchanted shard.
+    permission: godmace.admin
+    usage: /shard <singularity|abyss> [player]
+  artifactplatform:
+    description: Toggle a permanent artifact platform at your location.
+    permission: godmace.admin
+    usage: /artifactplatform [radius]
+  vow:
+    description: Show a player the God Mace vow.
+    usage: /vow <player|yes|no>
+permissions:
+  godmace.admin:
+    default: op
+  godmace.nick:
+    default: true

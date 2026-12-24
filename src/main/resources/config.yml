@@ -1,0 +1,57 @@
+# Damage values are health points; 20 ticks equal one second.
+damage:
+  # True damage dealt by the Sonic Beam ability.
+  beam: 8.0
+  # True damage dealt by the Knock-up ability (5.0 = 2.5 hearts).
+  knockup: 5.0
+
+dash:
+  speed: 2.0
+  max-distance: 14.0
+
+chain:
+  range: 70.0
+  pull-speed: 0.8
+  cooldown-seconds: 15
+
+swords:
+  judgement:
+    range: 64.0
+    height: 7.0
+    cooldown-seconds: 45
+    launch-cooldown-seconds: 20
+  cosmic-teleport-range: 50.0
+  cosmic-teleport-cooldown-seconds: 10
+  black-hole:
+    radius: 12.0
+    damage: 6.0
+    pull-strength: 0.11
+    duration-ticks: 60
+    cooldown-seconds: 30
+  aether:
+    guard-blocks: 3
+    guard-duration-ticks: 200
+    guard-cooldown-seconds: 25
+    restoration-health: 40.0
+    restoration-duration-ticks: 400
+    restoration-cooldown-seconds: 40
+    storm-cooldown-seconds: 30
+
+singularity:
+  sphere-radius: 18
+  formation-ticks: 60
+  domain-duration-ticks: 900
+  cooldown-seconds: 105
+  swap-cooldown-seconds: 5
+
+abyss:
+  # The Abyss summons Abyssal Wardens and one Abyssal Wither.
+  warden-count: 2
+  warden-health: 180.0
+  warden-melee-damage: 5.0
+  awareness-range: 128.0
+  target-range: 256.0
+  cooldown-seconds: 180
+  warden-teleport-cooldown-seconds: 3
+  # Delay between special abilities for the whole Abyss summon group. Melee is unaffected.
+  ability-cooldown-seconds: 5
